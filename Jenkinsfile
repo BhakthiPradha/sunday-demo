@@ -5,7 +5,7 @@ pipeline {
     stages {
         stage('Welcome') {
             steps {
-                echo 'Welcome to next!'
+                echo 'Welcome to next changesgit!'
             }
         }
     }
